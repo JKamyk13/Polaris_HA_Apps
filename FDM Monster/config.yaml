@@ -1,26 +1,23 @@
 name: "FDM Monster"
 description: "Manage and monitor FDM 3D printers"
 slug: "fdm_monster"
-version: "2.1.0-2"
+version: "2.1.0-3"
 url: "https://github.com/fdm-monster/fdm-monster"
 arch:
   - amd64
   - aarch64
 
 startup: application
-boot: auto
+boot: manual
 init: false
 
-# Publish the web interface directly because the application does not currently work behind Home Assistant Ingress.
 ports:
   4000/tcp: 4000
-
 ports_description:
   4000/tcp: "FDM Monster web interface"
 
 panel_icon: "mdi:printer-3d"
 panel_title: "FDM Monster"
 
-# Persist the SQLite database and uploaded media in the add-on configuration directory.
 map:
   - addon_config:rw

@@ -1,8 +1,8 @@
 build_from:
-  amd64: "fdmmonster/fdm-monster:2.1.0"
-  aarch64: "fdmmonster/fdm-monster:2.1.0"
+  amd64: "fdmmonster/fdm-monster:latest"
+  aarch64: "fdmmonster/fdm-monster:latest"
 
 labels:
   org.opencontainers.image.title: "FDM Monster"
-  org.opencontainers.image.description: "FDM Monster Home Assistant add-on using SQLite"
+  org.opencontainers.image.description: "FDM Monster Home Assistant add-on"
   org.opencontainers.image.source: "https://github.com/fdm-monster/fdm-monster"
