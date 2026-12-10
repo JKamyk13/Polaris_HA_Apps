@@ -1,7 +1,7 @@
 name: "FDM Monster"
 description: "Manage and monitor FDM 3D printers"
 slug: "fdm_monster"
-version: "2.1.0-3"
+version: "2.1.0-4"
 url: "https://github.com/fdm-monster/fdm-monster"
 arch:
   - amd64
@@ -10,6 +10,9 @@ arch:
 startup: application
 boot: manual
 init: false
+
+# Open the app directly in the browser; this is not Home Assistant Ingress.
+webui: "http://[HOST]:[PORT:4000]/"
 
 ports:
   4000/tcp: 4000
