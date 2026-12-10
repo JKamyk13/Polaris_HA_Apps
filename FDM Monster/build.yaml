@@ -1,0 +1,8 @@
+build_from:
+  amd64: "fdmmonster/fdm-monster:latest"
+  aarch64: "fdmmonster/fdm-monster:latest"
+
+labels:
+  org.opencontainers.image.title: "FDM Monster"
+  org.opencontainers.image.description: "FDM Monster Home Assistant add-on"
+  org.opencontainers.image.source: "https://github.com/fdm-monster/fdm-monster"
