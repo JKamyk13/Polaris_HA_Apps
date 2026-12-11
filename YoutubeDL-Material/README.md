@@ -27,6 +27,13 @@ Home Assistant Media folder:
 - `media/subscriptions/`
 - `media/users/`
 
+## User accounts
+
+Multi-user mode and self-registration are enabled. Create accounts through the
+YoutubeDL-Material interface; these accounts are separate from Home Assistant
+accounts. Registration is available to anyone who can reach the interface, so
+keep the add-on restricted to trusted networks.
+
 ## Image
 
 The add-on is based on the official `tzahi12345/youtubedl-material:latest`
