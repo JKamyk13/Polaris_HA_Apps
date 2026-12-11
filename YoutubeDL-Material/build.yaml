@@ -1,0 +1,3 @@
+build_from:
+  amd64: "tzahi12345/youtubedl-material:latest"
+  aarch64: "tzahi12345/youtubedl-material:latest"
