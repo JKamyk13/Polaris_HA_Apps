@@ -29,10 +29,12 @@ Home Assistant Media folder:
 
 ## User accounts
 
-Multi-user mode and self-registration are enabled. Create accounts through the
-YoutubeDL-Material interface; these accounts are separate from Home Assistant
-accounts. Registration is available to anyone who can reach the interface, so
-keep the add-on restricted to trusted networks.
+Multi-user mode is enabled. Use the **Allow account registration** toggle on
+the add-on's Configuration tab to allow or prevent new users from registering.
+Restart the add-on after changing this setting. YoutubeDL-Material accounts are
+separate from Home Assistant accounts. When registration is enabled, anyone who
+can reach the interface can create an account, so keep the add-on restricted to
+trusted networks.
 
 ## Image
 

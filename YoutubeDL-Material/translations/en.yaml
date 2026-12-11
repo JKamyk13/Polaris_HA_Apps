@@ -1,0 +1,4 @@
+configuration:
+  allow_registration:
+    name: "Allow account registration"
+    description: "Allow new users to register through the YoutubeDL-Material interface."

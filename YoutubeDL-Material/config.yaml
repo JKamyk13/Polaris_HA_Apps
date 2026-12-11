@@ -1,7 +1,7 @@
 name: "YoutubeDL-Material"
 description: "Download and manage media with YoutubeDL-Material"
 slug: "youtubedl_material"
-version: "1.0.1"
+version: "1.0.2"
 url: "https://github.com/Tzahi12345/YoutubeDL-Material"
 arch:
   - amd64
@@ -20,10 +20,14 @@ ports_description:
 panel_icon: "mdi:youtube"
 panel_title: "YoutubeDL-Material"
 
+options:
+  allow_registration: true
+schema:
+  allow_registration: bool
+
 environment:
   ytdl_use_local_db: "true"
   ytdl_multi_user_mode: "true"
-  ytdl_allow_registration: "true"
   ytdl_audio_folder_path: "media/audio/"
   ytdl_video_folder_path: "media/video/"
   ytdl_subscriptions_base_path: "media/subscriptions/"
