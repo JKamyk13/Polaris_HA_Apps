@@ -39,5 +39,6 @@ trusted networks.
 ## Image
 
 The add-on is based on the official `tzahi12345/youtubedl-material:latest`
-image. If architectures change or you have trouble pulling the image, check its
-availability on Docker Hub for your platform.
+image and installs managed Python 3.11 so current yt-dlp versions work with the
+upstream image. If architectures change or you have trouble pulling the image,
+check its availability on Docker Hub for your platform.
