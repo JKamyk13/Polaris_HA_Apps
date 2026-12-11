@@ -1,0 +1,36 @@
+name: "YoutubeDL-Material"
+description: "Pobieraj i zarządzaj multimediami przez YoutubeDL-Material"
+slug: "youtubedl_material"
+version: "1.0.0"
+url: "https://github.com/Tzahi12345/YoutubeDL-Material"
+arch:
+  - amd64
+  - aarch64
+
+startup: application
+boot: auto
+init: false
+
+webui: "http://[HOST]:[PORT:17442]/"
+ports:
+  17442/tcp: 8998
+ports_description:
+  17442/tcp: "Interfejs webowy YoutubeDL-Material"
+
+panel_icon: "mdi:youtube"
+panel_title: "YoutubeDL-Material"
+
+environment:
+  ytdl_use_local_db: "true"
+  ytdl_audio_folder_path: "media/audio/"
+  ytdl_video_folder_path: "media/video/"
+  ytdl_subscriptions_base_path: "media/subscriptions/"
+  ytdl_users_base_path: "media/users/"
+
+map:
+  - type: addon_config
+    read_only: false
+    path: /app/appdata
+  - type: media
+    read_only: false
+    path: /app/media
