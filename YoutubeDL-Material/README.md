@@ -1,34 +1,34 @@
 # YoutubeDL-Material
 
-Dodatek uruchamia oficjalny obraz Docker YoutubeDL-Material w Home Assistant.
-Obraz źródłowy obsługuje architektury `amd64` oraz `arm64` (w Home Assistant:
-`amd64` i `aarch64`).
+This add-on runs the official YoutubeDL-Material Docker image in Home Assistant.
+The source image supports `amd64` and `arm64` architectures (known as `amd64`
+and `aarch64` in Home Assistant).
 
-## Instalacja i dostęp
+## Installation and access
 
-Zainstaluj dodatek z tego repozytorium i uruchom go. Interfejs jest dostępny
-przyciskiem **Otwórz interfejs webowy** lub bezpośrednio pod adresem:
+Install and start the add-on from this repository. Open the interface using the
+**Open Web UI** button or directly at:
 
-`http://<adres-IP-home-assistant-w-sieci-lokalnej>:8998/`
+`http://<home-assistant-local-ip-address>:8998/`
 
-Port `8998` jest mapowany bezpośrednio na port aplikacji w kontenerze, więc
-można łączyć się z nim z sieci lokalnej niezależnie od ingress Home Assistant.
-Port hosta można zmienić w konfiguracji sieci dodatku.
+Port `8998` is mapped directly to the application port inside the container, so
+you can access it from your local network independently of Home Assistant
+ingress. You can change the host port in the add-on's network settings.
 
-## Dane
+## Data
 
-Dodatek używa wbudowanej bazy JSON, więc nie wymaga osobnego MongoDB.
-Ustawienia i baza danych są przechowywane w konfiguracji dodatku. Pobrane
-materiały i pliki subskrypcji trafiają do współdzielonego katalogu Media
-Home Assistant:
+The add-on uses the built-in JSON database and does not require a separate
+MongoDB instance. Settings and the database are stored in the add-on
+configuration. Downloads and subscription files are stored in the shared
+Home Assistant Media folder:
 
 - `media/audio/`
 - `media/video/`
 - `media/subscriptions/`
 - `media/users/`
 
-## Obraz
+## Image
 
-Dodatek bazuje na oficjalnym `tzahi12345/youtubedl-material:latest`.
-W razie zmiany architektury lub problemów z pobieraniem obrazu sprawdź jego
-dostępność w Docker Hub dla danej platformy.
+The add-on is based on the official `tzahi12345/youtubedl-material:latest`
+image. If architectures change or you have trouble pulling the image, check its
+availability on Docker Hub for your platform.

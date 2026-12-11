@@ -1,5 +1,5 @@
 name: "YoutubeDL-Material"
-description: "Pobieraj i zarządzaj multimediami przez YoutubeDL-Material"
+description: "Download and manage media with YoutubeDL-Material"
 slug: "youtubedl_material"
 version: "1.0.0"
 url: "https://github.com/Tzahi12345/YoutubeDL-Material"
@@ -15,7 +15,7 @@ webui: "http://[HOST]:[PORT:17442]/"
 ports:
   17442/tcp: 8998
 ports_description:
-  17442/tcp: "Interfejs webowy YoutubeDL-Material"
+  17442/tcp: "YoutubeDL-Material web interface"
 
 panel_icon: "mdi:youtube"
 panel_title: "YoutubeDL-Material"
