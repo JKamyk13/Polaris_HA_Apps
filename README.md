@@ -14,3 +14,8 @@ Home Assistant add-on repository maintained by JKamyk13.
 4. Install **FDM Monster** from the repository.
 
 The add-on exposes its web interface on port 4000. Use **Open Web UI** in Home Assistant to open the app directly. This is an external web UI link, not Home Assistant Ingress. SQLite data and media are stored in the add-on's persistent configuration directory.
+
+## Legal
+
+- [License](LICENSE)
+- [Third-party notices](NOTICE.md)
