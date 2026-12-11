@@ -1,7 +1,7 @@
 name: "YoutubeDL-Material"
 description: "Download and manage media with YoutubeDL-Material"
 slug: "youtubedl_material"
-version: "1.0.2"
+version: "1.0.3"
 url: "https://github.com/Tzahi12345/YoutubeDL-Material"
 arch:
   - amd64
