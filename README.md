@@ -1,20 +1,20 @@
 # Polaris Home Assistant Apps
 
-A collection of Home Assistant add-ons maintained by **JKamyk13**.
+A collection of Home Assistant apps maintained by **JKamyk13**.
 
-## Add-ons
+## Apps
 
 ### FDM Monster
 
-A Home Assistant add-on for [FDM Monster](https://github.com/fdm-monster/fdm-monster), a 3D printer farm management platform.
+A Home Assistant app for [FDM Monster](https://github.com/fdm-monster/fdm-monster), a 3D printer farm management platform.
 
 ### YouTubeDL-Material
 
-A Home Assistant add-on for [YouTubeDL-Material](https://github.com/Tzahi12345/YoutubeDL-Material), a self-hosted video and audio downloader with multi-user support.
+A Home Assistant app for [YouTubeDL-Material](https://github.com/Tzahi12345/YoutubeDL-Material), a self-hosted video and audio downloader with multi-user support.
 
 ## Installation
 
-1. Open **Settings → Add-ons → Add-on Store** in Home Assistant.
+1. Open **Settings → Apps → App Store** in Home Assistant.
 2. Open the menu and select **Repositories**.
 3. Add this repository:
 
@@ -22,7 +22,7 @@ A Home Assistant add-on for [YouTubeDL-Material](https://github.com/Tzahi12345/Y
    https://github.com/JKamyk13/Polaris_HA_Apps
    ```
 
-4. Refresh the add-on store and install the desired add-on.
+4. Refresh the App Store and install the desired app.
 
 ## Licensing
 
