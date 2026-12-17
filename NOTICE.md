@@ -24,7 +24,7 @@ This project includes an integration with FDM Monster, an independent open-sourc
 
 FDM Monster is a separate project and is not developed, maintained, or officially endorsed by the Polaris Home Assistant Apps project.
 
-### 3. Third-party branding and graphics
+### 3. FDM Monster branding and graphics
 
 The FDM Monster logo used in this project originates from the FDM Monster project:
 
@@ -67,17 +67,53 @@ The licensing status of individual graphic assets, including the logo, should be
 
 No ownership claim or independent relicensing of YouTubeDL-Material branding or artwork is made by this project.
 
-### 6. Independence and affiliation
+### 6. AMPI – AI Multi-Printer Interface
+
+This repository includes an independent Home Assistant adaptation and packaging of [AMPI – AI Multi-Printer Interface](https://github.com/apohl23-oss/ampi).
+
+- **Original project:** https://github.com/apohl23-oss/ampi
+- **Original author / copyright holder:** apohl23-oss
+- **Copyright:** Copyright (c) 2026 apohl23-oss
+- **Source code license:** MIT License
+- **Original license file:** https://github.com/apohl23-oss/ampi/blob/main/LICENSE
+
+AMPI is a separate open-source project providing a local interface for monitoring and managing supported 3D printers, with features including notifications, G-code analysis and AI-assisted functionality.
+
+The version distributed through Polaris Home Assistant Apps is an independent adaptation intended for use in the Home Assistant Apps environment. It is not an official AMPI release.
+
+The original AMPI copyright notice and MIT License permission notice must be retained in copies or substantial portions of the original AMPI software.
+
+Any modifications, packaging changes or adaptations made for Home Assistant do not imply ownership of the original AMPI software.
+
+AMPI is not developed, maintained, sponsored or officially endorsed by the Polaris Home Assistant Apps project.
+
+### 7. AMPI branding and graphics
+
+The AMPI icon used by this project originates from the original AMPI repository:
+
+https://github.com/apohl23-oss/ampi/blob/main/packaging/icons/ampi.png
+
+The icon is included to identify the AMPI-based application.
+
+- **Asset:** `packaging/icons/ampi.png`
+- **Original repository:** https://github.com/apohl23-oss/ampi
+- **Copyright / ownership:** Remains with the respective rights holder.
+
+The icon is a third-party graphic asset. Its licensing status should be considered separately from the MIT license covering AMPI source code.
+
+No independent ownership claim or relicensing of the original AMPI icon is made by this project.
+
+### 8. Independence and affiliation
 
 Polaris Home Assistant Apps is an independent community project.
 
-It is not affiliated with, sponsored by, or officially endorsed by the FDM Monster or YouTubeDL-Material development teams.
+It is not affiliated with, sponsored by, or officially endorsed by the FDM Monster, YouTubeDL-Material or AMPI development teams.
 
-All third-party project names, trademarks, logos, and branding remain the property of their respective owners.
+All third-party project names, trademarks, logos and branding remain the property of their respective owners.
 
-### 7. Third-party software and assets
+### 9. Third-party software and assets
 
-Third-party software, libraries, dependencies, services, and assets remain subject to their respective licenses and terms of use.
+Third-party software, libraries, dependencies, services and assets remain subject to their respective licenses and terms of use.
 
 The inclusion of third-party software in this repository does not change its original license.
 
