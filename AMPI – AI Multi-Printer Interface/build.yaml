@@ -1,0 +1,8 @@
+build_from:
+  amd64: "ghcr.io/apohl23-oss/ampi:0.7.2"
+  aarch64: "ghcr.io/apohl23-oss/ampi:0.7.2"
+
+labels:
+  org.opencontainers.image.title: "AMPI – AI Multi-Printer Interface"
+  org.opencontainers.image.description: "AMPI Home Assistant app"
+  org.opencontainers.image.source: "https://github.com/apohl23-oss/ampi"

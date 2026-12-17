@@ -1,0 +1,25 @@
+name: "AMPI – AI Multi-Printer Interface"
+slug: ampi
+description: "Monitor and manage Klipper/Moonraker and Bambu Lab 3D printers"
+version: "0.7.2-1"
+url: "https://github.com/apohl23-oss/ampi"
+arch:
+  - amd64
+  - aarch64
+
+startup: application
+boot: auto
+init: false
+timezone: true
+
+webui: "http://[HOST]:[PORT:8770]/"
+ports:
+  8770/tcp: 8770
+ports_description:
+  8770/tcp: "AMPI web interface"
+
+panel_icon: "mdi:printer-3d"
+panel_title: "AMPI"
+
+map:
+  - addon_config:rw
